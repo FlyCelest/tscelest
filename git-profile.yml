@@ -1,0 +1,22 @@
+project:
+  name: tscelest
+  description: TypeScript/Node.js port of pycelest — AI agent framework
+  visibility: private
+  language: typescript
+
+git:
+  user:
+    name: Lovanirainy Theogene Eddy Celestin RAFANOMEZANA
+    email: eddy.celestin.raf@gmail.com
+  remote:
+    origin: git@github.com:FlyCelest/tscelest.git
+    default_branch: main
+  ssh_key: ~/.ssh/id_ed25519_perso
+
+release:
+  tag_format: "v{version}"
+  version_file: package.json
+  publish:
+    - target: npm
+    - target: github_release
+      generate_notes: true
